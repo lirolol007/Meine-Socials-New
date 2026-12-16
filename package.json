@@ -16,7 +16,7 @@
     "@tsparticles/engine": "^4.6.0",
     "@tsparticles/preset-hyperspace": "^4.6.0",
     "@tsparticles/preset-stars": "^4.6.0",
-    "astro": "^7.4.12",
+    "astro": "^7.5.2",
     "tsparticles": "^4.6.0"
   }
 }
